@@ -1,0 +1,6 @@
+{
+  "name": "Smart File Explorer",
+  "description": "Native Android smart file manager with local storage analytics, Media3 music player, and real-time DSP BPM detection engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
